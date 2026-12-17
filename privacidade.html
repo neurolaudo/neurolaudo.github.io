@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade – NeuroLaudo</title>
+<meta name="description" content="Como o NeuroLaudo acessa, usa e guarda os dados da conta Google ao ligar o Google Agenda.">
+<style>
+  :root { --tinta: #1F2937; --suave: #4B5563; --linha: #E5E7EB; --marca: #1D4E89; --fundo: #F8FAFC; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--tinta);
+         background: var(--fundo); line-height: 1.6; }
+  header { background: var(--marca); color: #fff; padding: 36px 24px 30px; }
+  header .caixa, main { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: 1.8rem; }
+  header p { margin: 0; opacity: .92; }
+  header a { color: #fff; }
+  main { padding: 28px 24px 48px; }
+  section { background: #fff; border: 1px solid var(--linha); border-radius: 10px; padding: 20px 26px; margin-bottom: 18px; }
+  h2 { margin: 0 0 8px; font-size: 1.15rem; color: var(--marca); }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .nota { color: var(--suave); font-size: .95rem; }
+  a { color: var(--marca); }
+  code { background: #EEF2F7; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <div class="caixa">
+    <h1>Política de privacidade</h1>
+    <p><a href="index.html">NeuroLaudo</a> · atualizada em 17 de dezembro de 2026</p>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Resumo</h2>
+    <p>O NeuroLaudo é um programa instalado no computador do profissional. Ele não tem servidor próprio: os dados ficam no computador de quem usa, num arquivo criptografado e protegido por senha. Esta política explica o que acontece com os dados da conta Google quando a pessoa decide ligar o programa ao Google Agenda.</p>
+  </section>
+
+  <section>
+    <h2>Quais dados do Google o programa acessa</h2>
+    <p>Só com a autorização da pessoa, dada na página do próprio Google, e só estes:</p>
+    <ul>
+      <li><strong>Agenda "NeuroLaudo"</strong> (permissão <code>calendar.app.created</code>): o programa cria na conta uma agenda própria e lê, cria, muda e apaga eventos apenas nela. Ele não lê nem altera nenhuma outra agenda.</li>
+      <li><strong>Horários ocupados da agenda principal</strong> (permissão <code>calendar.freebusy</code>): o programa vê apenas o início e o fim dos períodos ocupados, sem título, local, participantes ou descrição dos eventos.</li>
+      <li><strong>Endereço de e-mail da conta</strong> (permissões <code>openid</code> e <code>email</code>): usado só para mostrar a qual conta a agenda está ligada.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Para que esses dados são usados</h2>
+    <ul>
+      <li>Mostrar no celular, pelo Google Agenda, as sessões e os compromissos marcados no programa, e trazer para o programa o que for marcado, mudado ou apagado na agenda "NeuroLaudo".</li>
+      <li>Avisar, na agenda do programa, quando um horário já está ocupado na agenda principal.</li>
+    </ul>
+    <p>Os dados do Google são usados apenas para esses recursos, que a própria pessoa vê e usa. Não são usados para publicidade, não são vendidos, não são repassados a terceiros e não são usados para treinar modelos de inteligência artificial. Os dados da agenda não são enviados ao recurso de inteligência artificial do programa.</p>
+  </section>
+
+  <section>
+    <h2>Onde os dados ficam guardados</h2>
+    <ul>
+      <li>A troca de dados acontece diretamente entre o computador da pessoa e o Google. Nenhum dado da conta Google passa pelo fornecedor do programa ou é guardado por ele.</li>
+      <li>No computador, os eventos sincronizados e a autorização de acesso ficam dentro do arquivo de dados do programa, criptografado (AES-GCM) com uma chave derivada da senha da pessoa.</li>
+      <li>Se a pessoa ativar no programa a cópia dos dados numa pasta de nuvem dela (por exemplo, Google Drive ou OneDrive), vai para essa pasta o mesmo arquivo, criptografado.</li>
+      <li>Nos eventos da agenda "NeuroLaudo", as sessões aparecem como "Atendimento – nome do paciente". Nenhum outro dado do paciente vai para o Google.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Como retirar o acesso e apagar os dados</h2>
+    <ul>
+      <li>Nas Configurações do programa, o botão "Desligar" retira a autorização no Google e apaga a autorização guardada no computador.</li>
+      <li>A autorização também pode ser retirada a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>A agenda "NeuroLaudo" pode ser apagada pela própria pessoa no Google Agenda; isso não apaga nada no programa.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Política de dados do Google</h2>
+    <p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <p>Dúvidas sobre esta política podem ser enviadas pelo endereço de suporte mostrado na página de autorização do Google ou pelo canal de atendimento informado na licença do programa.</p>
+  </section>
+
+  <section lang="en">
+    <h2>English summary</h2>
+    <p class="nota">NeuroLaudo is a Windows desktop application for psychologists. With the user's consent it uses only non-sensitive Google scopes: <code>calendar.app.created</code> (creates a secondary calendar named "NeuroLaudo" and manages events only in that calendar), <code>calendar.freebusy</code> (reads only busy time ranges of the primary calendar, with no titles or details) and <code>openid email</code> (shows which account is connected). Data is exchanged directly between the user's computer and Google; the developer runs no server and never receives Google user data. Data is stored locally in an encrypted file. Google user data is used only to provide these user-facing features, is never sold, shared with third parties, used for advertising or used to train AI models. NeuroLaudo's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Access can be revoked at any time in the app or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+  </section>
+</main>
+</body>
+</html>
